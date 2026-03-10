@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Campaigns | LifeLink</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">🩸 LifeLink</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="donate.html">Donate</a></li>
+<li><a href="request.html">Request</a></li>
+<li><a href="eligibility.html">Eligibility</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="login.html" class="btn">Login</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section class="section">
+<h2>Upcoming Blood Camps</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Hyderabad Mega Camp</h3>
+<p>Date: 15 March 2026</p>
+<p>Location: Jubilee Hills</p>
+<button onclick="openCampForm()">Register</button>
+</div>
+</div>
+
+</section>
+
+<!-- POPUP FORM -->
+<div id="campPopup" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.6);">
+<div style="background:white; width:350px; padding:25px; margin:100px auto; border-radius:10px;">
+<h3>Camp Registration</h3>
+
+<form onsubmit="submitCamp(event)">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone" required>
+<button type="submit">Submit</button>
+<button type="button" onclick="closeCampForm()">Cancel</button>
+</form>
+
+</div>
+</div>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 LifeLink</p>
+</footer>
+
+<script>
+function openCampForm(){
+document.getElementById("campPopup").style.display="block";
+}
+
+function closeCampForm(){
+document.getElementById("campPopup").style.display="none";
+}
+
+function submitCamp(e){
+e.preventDefault();
+alert("✅ Successfully Registered for Blood Camp!");
+closeCampForm();
+}
+</script>
+
+</body>
+</html>

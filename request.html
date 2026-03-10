@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Request Blood</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">🩸 LifeLink</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="donate.html">Donate</a></li>
+<li><a href="campaigns.html">Campaigns</a></li>
+<li><a href="eligibility.html">Eligibility</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="#" onclick="logout()" class="btn">Logout</a></li>
+</ul>
+</nav>
+
+<main>
+
+<div class="form-container">
+<h2>Request Blood</h2>
+
+<form onsubmit="submitRequest(event)">
+<input type="text" placeholder="Patient Name" required>
+<input type="text" placeholder="Hospital Name" required>
+
+<select required>
+<option value="">Required Blood Group</option>
+<option>A+</option>
+<option>B+</option>
+<option>O+</option>
+</select>
+
+<input type="number" placeholder="Units Required" required>
+<input type="date" required>
+<input type="tel" placeholder="Contact Number" required>
+
+<button type="submit">Submit Request</button>
+</form>
+
+</div>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 LifeLink</p>
+</footer>
+
+<script>
+function submitRequest(e){
+    e.preventDefault();
+    alert("🩸 Blood Request Submitted Successfully! We are notifying donors.");
+}
+</script>
+
+</body>
+</html>

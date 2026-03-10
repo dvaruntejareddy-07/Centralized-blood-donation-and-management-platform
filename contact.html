@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact | LifeLink</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">🩸 LifeLink</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="donate.html">Donate</a></li>
+<li><a href="request.html">Request</a></li>
+<li><a href="campaigns.html">Campaigns</a></li>
+<li><a href="eligibility.html">Eligibility</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="login.html" class="btn">Login</a></li>
+</ul>
+</nav>
+
+<main>
+
+<div class="form-container">
+<h2>Contact Us</h2>
+
+<form onsubmit="sendMessage(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+
+</main>
+
+<footer class="footer">
+<p>📍 Hyderabad | 📞 +91 9876543210 | 📧 support@lifelink.org</p>
+</footer>
+
+<script>
+function sendMessage(e){
+    e.preventDefault();
+    alert("📩 Message Sent Successfully! Our team will contact you soon.");
+}
+</script>
+
+</body>
+</html>

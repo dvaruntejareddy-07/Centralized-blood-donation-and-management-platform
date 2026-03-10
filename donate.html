@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Donate Blood</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar">
+<div class="logo">🩸 LifeLink</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="request.html">Request</a></li>
+<li><a href="campaigns.html">Campaigns</a></li>
+<li><a href="eligibility.html">Eligibility</a></li>
+<li><a href="dashboard.html">Dashboard</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="#" class="btn">Logout</a></li>
+</ul>
+</nav>
+
+<main>
+
+<div class="form-container">
+<h2>Donor Registration</h2>
+
+<form onsubmit="registerDonor(event)">
+
+<input type="text" id="donorNameInput" placeholder="Full Name" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Phone" required>
+
+<select required>
+<option value="">Select Blood Group</option>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>O+</option>
+<option>AB+</option>
+</select>
+
+<input type="date" required>
+<textarea placeholder="Health Information" required></textarea>
+
+<button type="submit">Register</button>
+
+</form>
+</div>
+
+</main>
+
+<footer class="footer">
+<p>© 2026 LifeLink</p>
+</footer>
+
+<script>
+
+function registerDonor(e){
+    e.preventDefault();
+
+    let name = document.getElementById("donorNameInput").value;
+
+    // Save donor name for later use
+    localStorage.setItem("donorName", name);
+
+    alert("Please select a nearby hospital.");
+
+    // Redirect to hospital selection page
+    window.location.href = "hospitals.html";
+}
+
+</script>
+
+</body>
+</html>
